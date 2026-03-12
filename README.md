@@ -178,7 +178,7 @@ Focus marketing on high-spending age groups.
 
 ## 📷 Dashboard Preview
 
-Dashboard: ![Dashboard Preview](https://github.com/mayankyaduvnsi/Airbnb-Performance-Dashboard/blob/main/Airbnb%20Dashboard.png)
+Dashboard: ![Dashboard Preview](https://github.com/mayankyaduvnsi/customer_behavior_analysis-/blob/main/Snapshot.png)
 ---
 
 ## 👨‍💻 Author
