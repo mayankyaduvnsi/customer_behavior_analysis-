@@ -76,25 +76,6 @@ Data cleaning and preprocessing were performed using **Python and Pandas**.
 ✔ Data validation  
 ✔ Database integration
 
-### Feature Engineering
-
-New analytical features created:
-
-| Feature | Purpose |
-|---|---|
-| `age_group` | Customer segmentation |
-| `purchase_frequency_days` | Shopping behavior analysis |
-
-Example code:
-
-```python
-import pandas as pd
-
-df = pd.read_csv("shopping_data.csv")
-df.info()
-df.describe()
-```
-
 ---
 
 # 🧮 SQL Business Analysis
@@ -195,40 +176,18 @@ Focus marketing on high-spending age groups.
 
 ---
 
-# 🔄 Project Workflow
+## 📷 Dashboard Preview
 
-```
-Raw Dataset
-     ↓
-Data Cleaning (Python)
-     ↓
-Feature Engineering
-     ↓
-SQL Business Analysis
-     ↓
-Power BI Dashboard
-     ↓
-Business Insights
-```
+Dashboard: ![Dashboard Preview](https://github.com/mayankyaduvnsi/Airbnb-Performance-Dashboard/blob/main/Airbnb%20Dashboard.png)
+---
+
+## 👨‍💻 Author
+
+**Mayank Yadav**  
+Aspiring Data Analyst | Power BI Enthusiast  
 
 ---
 
-# 📁 Project Structure
+## ⭐ If you like this project
 
-```
-Customer-Shopping-Behavior-Analysis
-│
-├── dataset
-│   └── shopping_data.csv
-│
-├── python-analysis
-│   └── data_cleaning.ipynb
-│
-├── sql-queries
-│   └── business_analysis.sql
-│
-├── powerbi-dashboard
-│   └── shopping_behavior_dashboard.pbix
-│
-└── README.md
-```
+Give it a ⭐ on GitHub and feel free to connect!
